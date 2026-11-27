@@ -3,12 +3,10 @@
 A remake of *Star Wars Episode I-II-III* rebuilt in the Jedi Knight Dark Forces II decompilation project.
 
 ## Github Treeview
-[https://treegit.macosxjs.com/?url=igiteam/openjkdf2-star-wars-episode-i-ii-iii
-](https://treegit.macosxjs.com/?url=igiteam/openjkdf2-star-wars-episode-i-ii-iii)
+[https://treegit.macosxjs.com/?url=igiteam/openjkdf2-star-wars-episode-i-ii-iii](https://treegit.macosxjs.com/?url=igiteam/openjkdf2-star-wars-episode-i-ii-iii)
 
 ## Github Tree Api Direct JSON
-[https://api.github.com/repos/igiteam/openjkdf2-star-wars-episode-i-ii-iii/git/trees/main?recursive=1
-](https://api.github.com/repos/igiteam/openjkdf2-star-wars-episode-i-ii-iii/git/trees/main?recursive=1)
+[https://api.github.com/repos/igiteam/openjkdf2-star-wars-episode-i-ii-iii/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/openjkdf2-star-wars-episode-i-ii-iii/git/trees/main?recursive=1)
 
 ## Reference Links
 [https://www.massassi.net/](https://www.massassi.net/)
@@ -27,6 +25,10 @@ A remake of *Star Wars Episode I-II-III* rebuilt in the Jedi Knight Dark Forces 
 
 [https://www.massassi.net/3dos/jk.html](https://www.massassi.net/3dos/jk.html)
 
+[https://www.moddb.com/mods/jkdf2-hd-videos](https://www.moddb.com/mods/jkdf2-hd-videos)
+
+[https://archive.org/details/DF2JKStarlightUpscale](https://archive.org/details/DF2JKStarlightUpscale)
+
 [How to install (and create!) single-player Dark Forces II: Jedi Knight and Mysteries of the Sith maps](https://steamcommunity.com/sharedfiles/filedetails/?id=2102184938)
 
 [https://www.moddb.com/games/star-wars-jedi-knight-dark-forces-ii/tutorials/jkedit-official-tutorials](https://www.moddb.com/games/star-wars-jedi-knight-dark-forces-ii/tutorials/jkedit-official-tutorials)
@@ -38,6 +40,8 @@ A remake of *Star Wars Episode I-II-III* rebuilt in the Jedi Knight Dark Forces 
 [![ZED Editor Tutorials](https://img.youtube.com/vi/8DoHek4jti4/maxresdefault.jpg)](https://www.youtube.com/playlist?list=PLb8oNKiUbnjEug75t5V8XUR26jmoyjEvs)
 
 ![MacOS Screenshot](docs/images/screenshot.png)
+
+[![Dark Forces 2 Jedi Knight - All Cutscenes 1080p Topaz Starlight Mini Upscale](https://img.youtube.com/vi/Xl3VTPwOoG8/maxresdefault.jpg)](https://ytembed.macosxjs.com/?WGwzVlRQd09vRzg)
 
 ## WS11WineCX20.0.4 (MacOSX Big Sur 32bit)
 [WS11WineCX20.0.4.tar.7z](https://github.com/vitor251093/porting-kit-engines/releases/download/wineskin/WS11WineCX20.0.4.tar.7z)
